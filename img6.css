@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+
+img{
+    width: 880px;
+    height: 600px;
+    margin: 85px;
+    margin-top: 150px;
+    box-shadow: 1px 6px 400px 1px rgba(255, 255, 255, 0.356);
+}
+

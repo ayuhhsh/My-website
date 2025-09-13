@@ -1,0 +1,232 @@
+
+
+:root {
+    --main-bg: rgb(255, 255, 255);
+    --primary: #9f6bff;
+    --accent: #fa709a;
+    --text: #000000;
+    --card-bg: #ffffff;
+    --shadow: 0 2px 16px rgba(44,62,80,0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #272727, #e0e5ff);
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 6px 16px;
+    border-radius: 6px;
+    border-color: white;
+}
+
+a:hover { 
+    background: white;
+    color: black; 
+} 
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  background: #242424;
+  color: #fff;
+  padding: 0 2rem;
+  height: 64px;
+  box-shadow: 0 2px 8px rgb(0, 0, 0);
+}
+
+
+.site-name {
+  color:rgb(213, 203, 255);
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.site-name:hover{
+cursor: pointer;
+color: rgb(255, 255, 255);
+transition: color 0.3s ease-in-out;
+}
+
+
+/* Center navigation */ 
+.navbar-center {
+  display: flex;
+  gap: 2rem;
+}
+
+#Home{
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.05rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background 0.2s;
+}
+
+effect aata h ...transition
+
+.nav-btn {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.05rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background 0.2s;
+}
+.nav-btn:hover {
+  background: #ffffff;
+  color: black;
+} 
+
+/* Right search box*/
+input {
+  border: 2px solid transparent;
+  width: 15em;
+  height: 2.5em;
+  padding-left: 0.8em;
+  outline: none;
+  overflow: hidden;
+  background-color: #000000;
+  border-radius: 10px;
+  transition: all 0.5s;
+}
+
+input:hover,
+input:focus {
+  border: 2px solid #686868;
+  box-shadow: 0px 0px 0px 2px #696969;
+  background-color: rgb(255, 255, 255);
+}
+
+
+.hero {
+    max-width: 700px;
+    margin: 48px auto 0 auto;
+    text-align: center;
+    padding: 40px 24px;
+    background: linear-gradient(to bottom, #e0e5ff 0%, #191822 100%);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.hero h1 {
+    color: #222;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 1rem;
+    color: #222;
+    margin-bottom: 28px;
+}
+
+button {
+  cursor: pointer;
+  position: relative; 
+  padding: 10px 10px;
+  font-size: 15px;
+  color: rgb(255, 255, 255);
+  border: 2px solid rgb(0, 0, 0);
+  border-radius: 34px;
+  background-color: black;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.320, 1);
+  overflow: hidden;
+}
+
+button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 50px;
+  height: 50px;
+  border-radius: inherit;
+  scale: 0;
+  z-index: -1;
+  background-color: rgb(255, 255, 255);
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+button:hover::before {
+  scale: 3;
+}
+
+button:hover {
+  color: #212121;
+  scale: 1.1;
+  box-shadow: 0 0px 20px rgba(255, 255, 255, 0.4);
+  border: 2px solid rgb(0,0,0);
+}
+
+button:active {
+  scale: 1;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin: 48px auto;
+    max-width: 1100px;
+}
+
+.card {
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+    padding: 32px 24px;
+    border-radius: 14px;
+    max-width: 300px;
+    transition: transform 0.3s, box-shadow 0.2s;
+    background: linear-gradient(to bottom, #1f1f1fcc, #e0e5ff);
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.045);
+    box-shadow: 0 4px 32px rgba(0, 0, 0, 0.18);
+}
+
+.card h4 {
+    color: rgba(0, 0, 0, 0.774);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #222121;
+    font-size: 1rem;
+}
+
+main {
+  flex: 1; /* grows to fill space */
+}
+
+footer {
+    text-align: center;
+    padding: 28px;
+    color: #ffffff;
+    font-size: 1rem;
+    background: #333333;
+    margin-top: 32px;
+    margin-bottom: 0px;
+    box-shadow: 0 2px 8px rgb(0, 0, 0);
+    border-radius: 16px 16px 0 0 ;    
+}

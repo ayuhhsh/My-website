@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    color: var(--text);
+    font-family: 'Inter', sans-serif; 
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #272727, #e0e5ff);
+
+}
+
+a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    padding: 6px 16px;
+    border-radius: 6px;
+    border-color: white;
+    transition: background 0.2s; 
+}
+
+a:hover {
+    background: var(--primary);
+    color: #ffffff; 
+} 
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  background: #242424;
+  color: #fff;
+  padding: 0 2rem;
+  height: 64px;
+  box-shadow: 0 2px 8px rgb(0, 0, 0);
+  top: 0;
+}
+
+.site-name {
+  color:rgb(213, 203, 255);
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.site-name:hover{
+cursor: pointer;
+color: rgb(255, 255, 255);
+transition: color 0.3s ease-in-out;
+}
+
+/* Center navigation  */
+.navbar-center {
+  display: flex;
+  gap: 2rem;
+}
+
+#Home{
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.05rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background 0.2s;
+  
+
+}
+.nav-btn {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.05rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background 0.2s;
+}
+.nav-btn:hover {
+  background: #ffffff;
+  color: black;
+}
+
+/* Right search box*/
+input {
+  border: 2px solid transparent;
+  width: 15em;
+  height: 2.5em;
+  padding-left: 0.8em;
+  outline: none;
+  overflow: hidden;
+  background-color: #000000;
+  border-radius: 10px;
+  transition: all 0.5s;
+}
+
+input:hover,
+input:focus {
+  border: 2px solid #686868;
+  box-shadow: 0px 0px 0px 2px #696969;
+  background-color: rgb(255, 255, 255);
+}
+
+
+h2{
+    color: white;
+    margin-top: 100px;  
+}
+
+
+
+main {
+  flex: 1; /* grows to fill space */
+}
+
+footer {
+    text-align: center;
+    padding: 28px;
+    color: #ffffff;
+    font-size: 1rem;
+    background: #333333;
+    margin-top: 32px;
+    margin-bottom: 0px;
+    box-shadow: 0 2px 8px rgb(0, 0, 0);
+    border-radius: 16px 16px 0 0 ;    
+}
